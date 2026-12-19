@@ -50,7 +50,7 @@ export default function Page() {
       <section id="service-areas" className={`wrap ${styles.locations}`}>
         <div><h2>Where we work</h2><p>We also meet remotely.</p></div>
         <div><h3>Brownwood, Texas</h3><p>On-site visits within 100 miles, including Abilene and Bangs.</p></div>
-        <div><h3>Johnson City, Tennessee</h3><p>On-site visits within 60 miles, including Kingsport, Bristol and Jonesborough.</p></div>
+        <div><h3>Johnson City, Tennessee</h3><p>On-site visits within 60 miles, including Kingsport, Bristol and Jonesborough. <Link href="/johnson-city-ai-consulting/">AI consulting in Johnson City</Link></p></div>
       </section>
     </>
   );

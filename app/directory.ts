@@ -28,6 +28,7 @@ export const directory = [
   ["/accounts-payable/", "Reviewing unpaid invoices", "SAP ABAP accounts payable aging duplicates invoices dashboard"],
   ["/client-success/", "Client success", "stories Keller Williams Johnson City Ryan Sarah McKinney MLS Koufax 137 LLC Science Hill High School CTE media server education Hyperion Electric inventory quotes invoicing purchasing wholesale accounting Excel real estate comparable sales"],
   ["/about/", "About Bishop Consulting", "company"],
+  ["/johnson-city-ai-consulting/", "AI consulting in Johnson City, TN", "local Johnson City Tennessee TN Tri Cities Kingsport Bristol Jonesborough AI consultant near me"],
   ["/about/#service-areas", "Service areas in Tennessee and Texas", "locations Johnson City TN Tri Cities Kingsport Bristol Jonesborough Brownwood Abilene Bangs TX on-site remote"],
   ["#contact", "Contact us", "reach email service@bishopconsulting.us"],
   ["consultation", "Request a consultation", "booking meeting contact"]

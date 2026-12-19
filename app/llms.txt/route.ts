@@ -24,7 +24,7 @@ ${pick(industries)}
 
 ## Company
 
-${pick(['/', '/about/', '/client-success/'])}
+${pick(['/', '/johnson-city-ai-consulting/', '/about/', '/client-success/'])}
 
 ## Demos
 

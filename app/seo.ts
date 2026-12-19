@@ -13,8 +13,10 @@ const OG_IMAGE = { url: '/opengraph-image.png', width: 1200, height: 630, alt: '
 
 // Every indexable page, used for the sitemap and llms.txt. Keep /industries/ out: that page was removed.
 export const pages: { path: string; title: string; description: string; priority: number }[] = [
-  { path: '/', title: 'AI Consulting for Small Businesses in Johnson City, TN', priority: 1,
+  { path: '/', title: 'AI Consulting & Automation in Johnson City, TN', priority: 1,
     description: 'Bishop Consulting helps small businesses in Johnson City, TN, the Tri-Cities and Brownwood, TX automate back-office work with AI, process automation, ERP and CRM integrations.' },
+  { path: '/johnson-city-ai-consulting/', title: 'AI Consulting in Johnson City, TN', priority: 0.9,
+    description: 'Looking for AI consulting in Johnson City, TN? Bishop Consulting helps Tri-Cities small businesses in Johnson City, Kingsport, Bristol and Jonesborough automate work with AI.' },
   { path: '/about/', title: 'About Us', priority: 0.8,
     description: 'Meet the four-person Bishop Consulting team helping small businesses put AI to work in Johnson City, Tennessee, Brownwood, Texas and remotely.' },
   { path: '/client-success/', title: 'Client Success Stories', priority: 0.8,

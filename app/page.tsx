@@ -13,7 +13,7 @@ export default function Page() {
         <div className="wrap">
           <div className="hero-copy">
             <h1 id="headline">AI consulting for small businesses</h1>
-            <p>We use technology to automate time-consuming back-office tasks so small businesses can get more done.</p>
+            <p>We use technology to automate time-consuming back-office tasks so small businesses in Johnson City, the Tri-Cities and Brownwood, Texas can get more done.</p>
             <ConsultationButton />
           </div>
         </div>

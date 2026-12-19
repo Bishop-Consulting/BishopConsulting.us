@@ -15,9 +15,14 @@ export const metadata: Metadata = {
   formatDetection: { telephone: false, address: false, email: false },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
   icons: {
-    icon: '/favicon-32x32.png',
+    icon: [
+      { url: '/favicon.ico', sizes: '32x32 48x48' },
+      { url: '/icon-48.png', sizes: '48x48', type: 'image/png' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' }
+    ],
     apple: '/apple-touch-icon.png'
-  }
+  },
+  manifest: '/site.webmanifest'
 };
 
 export const viewport: Viewport = {

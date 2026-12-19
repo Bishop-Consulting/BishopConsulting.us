@@ -22,7 +22,6 @@ export default function Page() {
       <section className="wrap services" id="services" aria-labelledby="services-heading">
         <div className="section-heading">
           <h2 id="services-heading">How can we help?</h2>
-          <Link href="/industries/" className="text-link">Browse by industry <svg aria-hidden="true"><use href="#arrow"/></svg></Link>
         </div>
         <div className="service-list">
           <article>

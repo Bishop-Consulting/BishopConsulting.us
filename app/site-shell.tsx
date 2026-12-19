@@ -12,7 +12,7 @@ import { directory, industryPages, specialties } from './directory';
 const legacy: Record<string, string> = {
   '#about': '/about/', '#location': '/about/#service-areas',
   '#solutions': '/#services', '#insights': '/client-success/',
-  '#agentic': '/agentic-workflow-optimization/', '#industries': '/industries/',
+  '#agentic': '/agentic-workflow-optimization/', '#industries': '/#services',
   '#approach': '/about/#approach'
 };
 

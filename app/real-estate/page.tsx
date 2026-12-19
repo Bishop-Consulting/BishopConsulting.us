@@ -8,7 +8,7 @@ export default function Page() {
     <>
       <section className="page-intro with-photo">
         <div className="wrap">
-          <p className="crumb"><Link href="/">Home</Link><span>/</span><Link href="/industries/">Industries</Link><span>/</span>Real estate</p>
+          <p className="crumb"><Link href="/">Home</Link><span>/</span>Real estate</p>
           <h1>Real estate &amp; property management</h1>
           <p>Coordinate maintenance visits, listing details and updates for property owners.</p>
         </div>

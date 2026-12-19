@@ -8,7 +8,7 @@ export default function Page() {
     <>
       <section className="page-intro with-photo">
         <div className="wrap">
-          <p className="crumb"><Link href="/">Home</Link><span>/</span><Link href="/industries/">Industries</Link><span>/</span>Small manufacturers</p>
+          <p className="crumb"><Link href="/">Home</Link><span>/</span>Small manufacturers</p>
           <h1>Small manufacturers</h1>
           <p>Compare quotes with actual costs for a machine shop or small production team.</p>
         </div>

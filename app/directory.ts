@@ -22,7 +22,6 @@ export const directory = [
   ["/process-automation/", "Process automation", "scheduling sales billing invoice software integration"],
   ["/ai-implementation/", "AI implementation", "artificial intelligence drafts consulting email"],
   ["/business-reporting/", "Business reporting", "invoices sales analytics"],
-  ["/industries/", "All industries", "local small businesses"],
   ...industryPages.map(([slug, label, tags]) => ["/" + slug + "/", label, "industries " + tags]),
   ["/about/#approach", "Our team", "approach AI artificial intelligence small business"],
   ["/manufacturing/", "Forecasting production costs", "manufacturing ERP Excel Power BI AI assistant budgets"],

@@ -322,13 +322,6 @@ figcaption { margin-top: .8rem; }
 /* Industries and service areas */
 .contact-strip .button { flex: none; }
 
-.industry-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3rem 1.65rem; padding-block: 3.6rem 4.4rem; }
-.industry-list a { display: block; text-decoration: none; }
-.industry-list img { width: 100%; aspect-ratio: 1.55; object-fit: cover; }
-.industry-list h2 { display: flex; justify-content: space-between; gap: .5rem; align-items: baseline; margin-top: 1.1rem; font-size: clamp(1.23rem, 1.52vw, 1.46rem); font-weight: 500; line-height: 1.25; letter-spacing: -.02em; text-wrap: balance; }
-.industry-list h2 svg { width: 1em; height: 1em; color: var(--blue); align-self: flex-start; margin-top: .12em; }
-.industry-list a:hover h2 { text-decoration: underline; text-underline-offset: .18em; }
-.industry-list p { margin-top: .7rem; line-height: 1.55; text-wrap: pretty; }
 
 
 .industry-example { display: grid; grid-template-columns: 39% 1fr; gap: 10%; }
@@ -349,24 +342,13 @@ figcaption { margin-top: .8rem; }
 .approach { border-top: 1px solid var(--rule); padding-block: 3.2rem; }
 .industry-example ~ .approach .text-link { margin-top: 1.2rem; }
 @media (max-width: 1120px) {
-  .industry-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .industry-list img { aspect-ratio: 2; }
-  .industry-list h2 { font-size: 1.4rem; }
   .industry-example { gap: 6%; }
 }
 @media (max-width: 800px) {
   .approach { padding-block: 2.5rem; }
   .industry-example { grid-template-columns: minmax(0,1fr); gap: 2.3rem; padding-block: 2.6rem; }
-  .industry-list { gap: 2.2rem 1.4rem; padding-block: 2.5rem; }
-  .industry-list h2 { font-size: 1.26rem; }
 }
 @media (max-width: 590px) {
-  .industry-list { grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: .6rem; }
-  .industry-list article + article { border-top: 1px solid var(--rule); }
-  .industry-list a { display: grid; grid-template-columns: 22% 1fr; gap: 1rem; align-items: center; padding-block: 1rem; }
-  .industry-list img { aspect-ratio: 1.15; }
-  .industry-list h2 { font-size: 1.12rem; margin: 0; }
-  .industry-list p { display: none; }
   .industry-example li { padding-left: 2.15rem; }
   .industry-example h4 { font-size: 1.1rem; }
 }

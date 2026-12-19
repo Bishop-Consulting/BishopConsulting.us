@@ -7,8 +7,7 @@ export function GET() {
   const link = (p: (typeof pages)[number]) => `- [${p.title}](${SITE_URL}${p.path}): ${p.description}`;
   const services = ['/workflow-assessment/', '/process-automation/', '/ai-implementation/', '/business-reporting/',
     '/agentic-workflow-optimization/', '/erp/', '/crm/', '/mls/', '/local-media-servers/'];
-  const industries = ['/trades/', '/restaurants/', '/retail/', '/auto-repair/', '/real-estate/',
-    '/professional-services/', '/dental-offices/', '/manufacturers/'];
+  const industries = ['/trades/', '/real-estate/'];
   const pick = (paths: string[]) => pages.filter(p => paths.includes(p.path)).map(link).join('\n');
   const body = `# ${SITE_NAME}
 
@@ -24,7 +23,7 @@ ${pick(industries)}
 
 ## Company
 
-${pick(['/', '/johnson-city-ai-consulting/', '/about/', '/client-success/'])}
+${pick(['/', '/about/', '/client-success/'])}
 
 ## Demos
 

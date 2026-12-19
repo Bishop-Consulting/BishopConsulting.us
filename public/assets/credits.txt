@@ -60,3 +60,6 @@ https://images.pexels.com/photos/3846559/pexels-photo-3846559.jpeg
 Project materials use simulated data.
 production.png and assistant.png — Chemical manufacturing forecasts and budget analysis
 invoice-list.png — SAP accounts payable dashboard
+
+Social sharing image
+opengraph-image.png uses johnson-city.webp (above), darkened, cropped and overlaid with text. Licensed under CC BY-SA 4.0.

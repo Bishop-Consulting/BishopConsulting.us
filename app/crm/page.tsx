@@ -1,13 +1,11 @@
+import { pageMetadata } from '../seo';
 import Image from 'next/image';
 import Link from 'next/link';
 import { CalendarDays, Mail, PanelsTopLeft, UsersRound } from 'lucide-react';
 import { QuoteButton } from '../consultation-modal';
 import styles from './crm.module.css';
 
-export const metadata = {
-  title: 'CRM integrations | Bishop Consulting',
-  description: 'We build custom applications, AI agents, dashboards and automated workflows that connect to your existing CRM.',
-};
+export const metadata = pageMetadata('/crm/');
 
 export default function Page() {
   return (

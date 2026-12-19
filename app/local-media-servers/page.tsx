@@ -1,12 +1,10 @@
+import { pageMetadata } from '../seo';
 import Image from 'next/image';
 import Link from 'next/link';
 
 import styles from './media.module.css';
 
-export const metadata = {
-  title: 'Local Media Servers | Bishop Consulting',
-  description: 'Husky is our in-house media server for schools and businesses. Explore local playback, library access, our integration manual and ongoing maintenance.',
-};
+export const metadata = pageMetadata('/local-media-servers/');
 
 export default function Page() {
   return (

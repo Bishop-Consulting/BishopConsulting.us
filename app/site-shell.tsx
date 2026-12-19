@@ -8,6 +8,7 @@ import { ArrowRight, ArrowUp, ChevronDown, Menu, Search, X } from 'lucide-react'
 import ConsultationModal, { ConsultationButton, ConsultationContext } from './consultation-modal';
 import VendorMark from './vendor-mark';
 import { directory, industryPages, specialties } from './directory';
+import { breadcrumb, pages } from './seo';
 
 const legacy: Record<string, string> = {
   '#about': '/about/', '#location': '/about/#service-areas',
@@ -26,6 +27,7 @@ export default function SiteShell({children}: {children: React.ReactNode}) {
   const path = usePathname();
   const slug = path.split('/')[1];
   const industry = industryPages.find(([id]) => id === slug);
+  const page = path !== '/' && pages.find(p => p.path === (path.endsWith('/') ? path : path + '/'));
   const [mobile, setMobile] = useState(false);
   const [dropdown, setDropdown] = useState('');
   const [query, setQuery] = useState('');
@@ -94,6 +96,8 @@ export default function SiteShell({children}: {children: React.ReactNode}) {
   }
 
   return <>
+    {page && <script type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb(page.path, page.title)) }} />}
     <a className="skip" href="#main">Skip to content</a>
     <svg className="symbols" aria-hidden="true">
       <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>

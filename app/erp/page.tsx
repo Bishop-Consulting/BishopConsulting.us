@@ -1,12 +1,10 @@
+import { pageMetadata } from '../seo';
 import Image from 'next/image';
 import Link from 'next/link';
 import VendorMark from '../vendor-mark';
 import styles from './erp.module.css';
 
-export const metadata = {
-  title: 'ERP Consulting | Bishop Consulting',
-  description: 'ERP consulting for SAP, Oracle and Ellucian Banner, including SAP Joule, AI agent development, ABAP programming and Oracle agentic workflows.',
-};
+export const metadata = pageMetadata('/erp/');
 
 export default function Page() {
   return (

@@ -1,9 +1,10 @@
+import { pageMetadata } from './seo';
 import { stories } from './client-success/stories';
 import { ConsultationButton } from './consultation-modal';
 import Image from 'next/image';
 import Link from 'next/link';
 
-export const metadata = { title: "Bishop Consulting | AI consulting for small businesses" };
+export const metadata = pageMetadata('/');
 
 export default function Page() {
   return (
@@ -30,7 +31,7 @@ export default function Page() {
               <circle cx="36" cy="37" r="11"/><path d="m44 45 8 8"/>
               <path className="accent" d="m31 37 3.5 3.5 6-7"/>
             </svg>
-            <h3 className="service-title">Workflow assessment</h3>
+            <h3 className="service-title"><Link href="/workflow-assessment/">Workflow assessment</Link></h3>
             <p>We sit down with you and review your workflows step by step to spot inefficiencies.</p>
           </article>
           <article>
@@ -38,7 +39,7 @@ export default function Page() {
               <path d="M4 6h18v13H4zM34 37h18v13H34zM22 12.5h21V27m-6-6 6 6 6-6M34 43.5H13V29m-6 6 6-6 6 6"/>
               <path className="accent" d="M9 12.5h8m22 31h8"/>
             </svg>
-            <h3 className="service-title">Process automation</h3>
+            <h3 className="service-title"><Link href="/process-automation/">Process automation</Link></h3>
             <p>We automate repetitive tasks that create bottlenecks in your workflow.</p>
           </article>
           <article>
@@ -46,7 +47,7 @@ export default function Page() {
               <path d="M11 11h34v34H11zM18 4v7m10-7v7m10-7v7M18 45v7m10-7v7m10-7v7M4 18h7m-7 10h7m-7 10h7m34-20h7m-7 10h7m-7 10h7"/>
               <path className="accent" d="m18 35 5.5-14h1L30 35m-9-5h6m9-9v14"/>
             </svg>
-            <h3 className="service-title">AI implementation</h3>
+            <h3 className="service-title"><Link href="/ai-implementation/">AI implementation</Link></h3>
             <p>We use AI where necessary to improve existing processes.</p>
           </article>
           <article>
@@ -54,7 +55,7 @@ export default function Page() {
               <path d="M5 49h47M10 49V35h8v14m6 0V28h8v21m6 0V21h8v28"/>
               <path className="accent" d="m6 25 13-10 9 4L46 5m-11 0h11v11"/>
             </svg>
-            <h3 className="service-title"><abbr title="Financial Planning and Analysis" style={{ textDecoration: 'none' }}>FP&amp;A</abbr></h3>
+            <h3 className="service-title"><Link href="/business-reporting/"><abbr title="Financial Planning and Analysis" style={{ textDecoration: 'none' }}>FP&amp;A</abbr></Link></h3>
             <p>We can help with all things finance.</p>
           </article>
         </div>

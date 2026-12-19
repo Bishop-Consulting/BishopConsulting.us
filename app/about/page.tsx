@@ -1,10 +1,8 @@
+import { pageMetadata } from '../seo';
 import Link from 'next/link';
 import styles from './about.module.css';
 
-export const metadata = {
-  title: 'About us | Bishop Consulting',
-  description: 'Meet the four-person team helping small businesses put AI to work in Brownwood, Texas, Johnson City, Tennessee and remotely.',
-};
+export const metadata = pageMetadata('/about/');
 
 // Simplified state outlines. City markers use the same projection as the outlines.
 function ServiceMap() {

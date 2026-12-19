@@ -1,7 +1,8 @@
+import { pageMetadata } from '../seo';
 import Image from 'next/image';
 import Link from 'next/link';
 
-export const metadata = { title: "Workflow assessment | Bishop Consulting" };
+export const metadata = pageMetadata('/workflow-assessment/');
 
 export default function Page() {
   return (

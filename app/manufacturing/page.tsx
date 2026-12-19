@@ -1,8 +1,9 @@
+import { pageMetadata } from '../seo';
 import Image from 'next/image';
 import Link from 'next/link';
 import Forecast from './Forecast';
 
-export const metadata = { title: "Forecasting production costs | Bishop Consulting" };
+export const metadata = pageMetadata('/manufacturing/');
 
 export default function Page() {
   return (

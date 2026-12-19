@@ -1,7 +1,8 @@
+import { pageMetadata } from '../seo';
 import Image from 'next/image';
 import Link from 'next/link';
 
-export const metadata = { title: "Dental offices | Bishop Consulting" };
+export const metadata = pageMetadata('/dental-offices/');
 
 export default function Page() {
   return (

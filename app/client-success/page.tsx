@@ -1,11 +1,9 @@
+import { pageMetadata } from '../seo';
 import { stories } from './stories';
 import Image from 'next/image';
 import Link from 'next/link';
 
-export const metadata = {
-  title: 'Client success | Bishop Consulting',
-  description: 'See how Ryan and Sarah McKinney at Keller Williams Johnson City use property research and comparable sales to keep sellers informed.',
-};
+export const metadata = pageMetadata('/client-success/');
 
 export default function Page() {
   return (

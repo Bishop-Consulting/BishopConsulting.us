@@ -1,12 +1,10 @@
+import { pageMetadata } from '../seo';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import styles from './mls.module.css';
 
-export const metadata = {
-  title: 'MLS integrations | Bishop Consulting',
-  description: 'We connect AI assistants to MLS data for property research, comparable sales and weekly seller updates. See how we connected clients to TVRMLS using MCP.',
-};
+export const metadata = pageMetadata('/mls/');
 
 export default function Page() {
   return (

@@ -1,7 +1,8 @@
+import { pageMetadata } from '../seo';
 import Image from 'next/image';
 import Link from 'next/link';
 
-export const metadata = { title: "Real estate & property management | Bishop Consulting" };
+export const metadata = pageMetadata('/real-estate/');
 
 export default function Page() {
   return (

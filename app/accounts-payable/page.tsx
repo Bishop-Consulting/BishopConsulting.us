@@ -1,8 +1,9 @@
+import { pageMetadata } from '../seo';
 import Image from 'next/image';
 import Link from 'next/link';
 import Invoices from './Invoices';
 
-export const metadata = { title: "Reviewing unpaid invoices | Bishop Consulting" };
+export const metadata = pageMetadata('/accounts-payable/');
 
 export default function Page() {
   return (

@@ -1,13 +1,11 @@
+import { pageMetadata } from '../seo';
 import { QuoteButton } from '../consultation-modal';
 import Link from 'next/link';
 import { ArrowDown } from 'lucide-react';
 import { AppShowcase } from './showcase';
 import styles from './workflow.module.css';
 
-export const metadata = {
-  title: 'Agentic Workflow Optimization | Bishop Consulting',
-  description: 'We build on your existing tools and workflows to automate repetitive tasks and give your team more time with clients.',
-};
+export const metadata = pageMetadata('/agentic-workflow-optimization/');
 
 export default function Page() {
   return (

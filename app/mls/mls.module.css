@@ -1,0 +1,29 @@
+.link { margin-top: 1.4rem; }
+img.zillow { object-fit: contain; background: #006aff; max-height: none; }
+.connection {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  align-items: center;
+  gap: 5%;
+  padding-block: clamp(3rem, 5vw, 4.5rem);
+}
+.logo { width: min(100%, 20rem); justify-self: center; }
+.connection > div {
+  padding-left: clamp(2rem, 5vw, 4.5rem);
+  border-left: 1px solid var(--rule);
+  text-wrap: pretty;
+}
+.connection p { max-width: 65ch; }
+.connection p:first-child {
+  font-size: clamp(1.25rem, 1.7vw, 1.5rem);
+  line-height: 1.45;
+  letter-spacing: -.015em;
+  color: var(--ink);
+}
+.connection p + p { margin-top: 1rem; font-size: 1.075rem; line-height: 1.6; color: var(--secondary); }
+@media (max-width: 800px) {
+  .connection { grid-template-columns: 1fr; gap: 1.6rem; padding-block: 2.5rem; }
+  .logo { justify-self: start; width: min(100%, 16rem); }
+  .connection > div { padding: 0; border: 0; }
+  .connection p + p, .link { font-size: 1rem; }
+}

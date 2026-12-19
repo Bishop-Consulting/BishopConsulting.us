@@ -1,0 +1,62 @@
+Bishop Consulting
+The wordmark and favicon are from the existing Bishop Consulting website.
+
+Software logos
+https://commons.wikimedia.org/wiki/File:SAP_2011_logo.svg
+https://commons.wikimedia.org/wiki/File:Oracle_logo.svg
+https://commons.wikimedia.org/wiki/File:Intuit_QuickBooks_logo.svg
+https://commons.wikimedia.org/wiki/File:Salesforce.com_logo.svg
+
+IBM Plex Sans
+https://fonts.google.com/specimen/IBM+Plex+Sans
+See OFL.txt for the SIL Open Font License.
+
+Downtown Johnson City and Buffalo Mountain
+johnson-city.webp by Mrgriffter, 2016
+https://commons.wikimedia.org/wiki/File:Johnson_City.jpg
+Resized, converted to WebP and cropped for display. Photo and adaptations licensed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Main Street, Johnson City
+main-street.webp, 2008, public domain
+https://commons.wikimedia.org/wiki/File:Johnsoncitydowntown.jpg
+
+Photographs from Pexels
+These are illustrative stock photographs. They do not identify Bishop Consulting staff or clients.
+
+consultation.webp
+https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg
+
+field-service.webp
+https://images.pexels.com/photos/8005368/pexels-photo-8005368.jpeg
+
+real-estate.webp
+https://images.pexels.com/photos/8292805/pexels-photo-8292805.jpeg
+
+office.webp
+https://images.pexels.com/photos/3184357/pexels-photo-3184357.jpeg
+
+plant.webp
+https://images.pexels.com/photos/257700/pexels-photo-257700.jpeg
+
+review.webp
+https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg
+
+restaurant.webp
+https://images.pexels.com/photos/2079438/pexels-photo-2079438.jpeg
+
+retail.webp
+https://images.pexels.com/photos/5709656/pexels-photo-5709656.jpeg
+
+garage.webp
+https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg
+
+dental.webp
+https://images.pexels.com/photos/305568/pexels-photo-305568.jpeg
+
+workshop.webp
+https://images.pexels.com/photos/3846559/pexels-photo-3846559.jpeg
+
+Project materials use simulated data.
+production.png and assistant.png — Chemical manufacturing forecasts and budget analysis
+invoice-list.png — SAP accounts payable dashboard

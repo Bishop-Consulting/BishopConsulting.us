@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 341" role="img" aria-label="LDAP.com — Lightweight Directory Access Protocol">
+  <path fill="#c82228" d="M25 215 74 130 109 190 95 215ZM89 145 108 113 131 153 112 185ZM95 227 143 143 192 227ZM163 165 182 130 231 215 192 215Z"/>
+  <g fill="#3b3b3b" font-family="Arial,sans-serif">
+    <text x="260" y="179" font-size="138" letter-spacing="7" textLength="748" lengthAdjust="spacingAndGlyphs">LDAP.com</text>
+    <text x="267" y="249" font-size="49" textLength="735" lengthAdjust="spacingAndGlyphs">Lightweight Directory Access Protocol</text>
+  </g>
+</svg>

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import SiteShell from './site-shell';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -23,7 +24,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <head><link rel="license" href="/assets/credits.txt" type="text/plain" /></head>
+      <body id="home"><SiteShell>{children}</SiteShell></body>
     </html>
   );
 }

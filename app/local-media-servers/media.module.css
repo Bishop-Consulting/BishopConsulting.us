@@ -1,0 +1,22 @@
+.hero img { object-fit: contain; background: #000; max-height: none; }
+.hero a[href="#benefits"], .section a:global(.text-link) { margin-top: 1.25rem; }
+.section { padding-block: clamp(2.5rem, 5vw, 4.25rem); font-size: 1.1rem; line-height: 1.6; }
+.section p { margin-top: .7rem; max-width: 66ch; text-wrap: pretty; }
+.section h2, .section h3 { text-wrap: balance; }
+.examples, .classroom, .split { display: grid; gap: clamp(2rem, 4vw, 4rem); }
+.examples, .classroom { grid-template-columns: repeat(2, 1fr); margin-top: 2rem; }
+.examples img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: center 40%; margin-bottom: 1.35rem; }
+.band { background: var(--light); }
+.split { grid-template-columns: 35% 1fr; }
+.classroom h3, .split h3 { font-size: 1.5rem; }
+.classroom p + h3, .split p + h3 { margin-top: 1.75rem; }
+.support { align-items: center; }
+.logo { display: block; width: min(100%, 17rem); margin-top: 1.25rem; }
+.support img { width: min(100%, 15rem); justify-self: center; box-shadow: 0 6px 18px #142a4026; }
+@media (max-width: 800px) {
+  .hero img { height: auto; }
+  .section { font-size: 1rem; }
+  .examples, .classroom, .split { grid-template-columns: 1fr; }
+  .split { gap: 1.5rem; }
+  .support img { width: min(60%, 12rem); }
+}

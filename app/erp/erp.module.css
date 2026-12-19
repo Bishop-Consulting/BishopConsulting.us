@@ -1,0 +1,24 @@
+.link { margin-top: 1.25rem; }
+.agents, .development { padding-block: clamp(2.5rem, 4vw, 3.75rem); }
+.platforms, .development { display: grid; gap: 5%; }
+.platforms { grid-template-columns: 1fr 1fr; margin-top: 2rem; }
+.platforms > div { display: flex; gap: 1.5rem; align-items: center; border-top: 2px solid var(--blue); padding-top: 1.5rem; }
+.platforms img { flex-shrink: 0; }
+.platforms h3 { font-size: 1.5rem; }
+.platforms p { margin-top: .4rem; font-size: 1.075rem; text-wrap: pretty; }
+.development { grid-template-columns: 30% 1fr; border-top: 1px solid var(--rule); align-items: center; }
+.development h2 { margin-top: .8rem; text-wrap: balance; }
+.development dl { margin: 0; font-size: 1.075rem; }
+.development dl > div { display: grid; grid-template-columns: 37% 1fr; gap: 1rem; padding-block: 1.15rem; }
+.development dl > div + div { border-top: 1px solid var(--rule); }
+.development dt { font-weight: 550; color: var(--blue); }
+.development dd { margin: 0; }
+@media (max-width: 900px) {
+  .platforms, .development { grid-template-columns: 1fr; gap: 1.5rem; }
+  .platforms > div { display: grid; grid-template-columns: 7rem 1fr; }
+}
+@media (max-width: 560px) {
+  .platforms > div { grid-template-columns: 1fr; gap: .85rem; }
+  .development dl > div { grid-template-columns: 1fr; gap: .3rem; }
+  .development dl > div:last-child { padding-bottom: 0; }
+}

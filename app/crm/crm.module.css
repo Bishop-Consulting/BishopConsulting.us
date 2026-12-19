@@ -1,0 +1,73 @@
+.hero { background: linear-gradient(110deg, #f6f8fa 25%, #e4f4ff 100%); }
+.intro {
+  display: grid;
+  grid-template-columns: 46% 51%;
+  gap: 3%;
+  align-items: center;
+  padding-block: clamp(2.5rem, 4vw, 4rem);
+}
+.intro h1 { font-size: clamp(2.5rem, 4.35vw, 3.95rem); }
+.summary {
+  margin-top: 1.2rem;
+  font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+  line-height: 1.55;
+  max-width: 43ch;
+  text-wrap: pretty;
+}
+.network {
+  position: relative;
+  aspect-ratio: 600 / 390;
+  container-type: inline-size;
+  background: radial-gradient(ellipse, #c5eaff 0%, transparent 68%);
+}
+.orbits {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  stroke: #8abfe1;
+  stroke-width: 1.2;
+  mask-image: linear-gradient(transparent, black 12% 88%, transparent);
+}
+.orbits > circle { opacity: .65; }
+.orbits > ellipse { stroke-dasharray: 5 6; }
+.orbits g { fill: #168dcc; stroke: white; stroke-width: 2; transform-origin: center; animation: turn 4s ease-out both; }
+@keyframes turn { from { transform: rotate(-32deg); } to { transform: rotate(0); } }
+.cloud, .network span { position: absolute; transform: translate(-50%,-50%); }
+.cloud { top: 50%; left: 50%; width: 33%; filter: drop-shadow(0 8px 14px #006d9c1f); }
+.network span {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+  padding: .7em .95em;
+  font-size: clamp(.8rem, 3.15cqw, 1.17rem);
+  font-weight: 550;
+  background: white;
+  color: #153653;
+  border: 1px solid #d2e6f3;
+  box-shadow: 0 5px 16px #21496a10;
+  border-radius: .7em;
+  white-space: nowrap;
+}
+.network span svg { color: #0076b5; }
+.email { top: 21%; left: 23%; }
+.forms { top: 24%; left: 80%; }
+.contacts { top: 76%; left: 20%; }
+.calendar { top: 79%; left: 77%; }
+.quote {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-block: clamp(2.75rem, 5vw, 4.5rem);
+}
+.quote > h2 { text-wrap: balance; }
+.quote > button { flex: none; }
+@media (max-width: 800px) {
+  .quote { flex-direction: column; align-items: flex-start; }
+  .intro { grid-template-columns: 1fr; gap: 1.8rem; padding-block: 2rem; }
+  .intro h1 { font-size: clamp(2rem, 8vw, 3rem); }
+  .network { width: min(100%, 30rem); justify-self: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orbits g { animation: none; }
+}

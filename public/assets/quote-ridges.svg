@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 370" fill="none" stroke-width="1.1">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#083466"/>
+      <stop offset="1" stop-color="#083466" stop-opacity="0"/>
+    </linearGradient>
+    <path id="ridge" d="M-50 225 C110 322 196 140 314 191 S453 195 532 127 S615 75 675 43 S776 17 880 -98"/>
+    <g id="band">
+      <use href="#ridge"/><use href="#ridge" y="9"/><use href="#ridge" y="18"/><use href="#ridge" y="27"/><use href="#ridge" y="36"/>
+    </g>
+    <path id="hill" d="M-40 366 C140 254 181 361 288 286 S425 203 508 236 S630 179 700 180 S813 119 890 132"/>
+    <g id="near">
+      <use href="#hill"/><use href="#hill" y="10"/><use href="#hill" y="20"/><use href="#hill" y="30"/><use href="#hill" y="40"/>
+    </g>
+  </defs>
+  <g stroke="#609cd8" opacity=".55">
+    <use href="#band" y="-90"/><use href="#band" y="-45"/><use href="#band"/><use href="#band" y="45"/><use href="#band" y="90"/><use href="#band" y="135"/><use href="#band" y="180"/><use href="#band" y="225"/>
+  </g>
+  <path fill="#083466" d="M-40 366 C140 254 181 361 288 286 S425 203 508 236 S630 179 700 180 S813 119 890 132V400H-40Z"/>
+  <g stroke="#67ceff" opacity=".72">
+    <use href="#near"/><use href="#near" y="50"/><use href="#near" y="100"/><use href="#near" y="150"/><use href="#near" y="200"/>
+  </g>
+  <rect width="245" height="370" fill="url(#fade)"/>
+</svg>

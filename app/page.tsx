@@ -12,8 +12,8 @@ export default function Page() {
       <section className="hero" aria-labelledby="headline">
         <div className="wrap">
           <div className="hero-copy">
-            <h1 id="headline">AI consulting for small businesses</h1>
-            <p>We use technology to automate time-consuming back-office tasks so small businesses can get more done.</p>
+            <h1 id="headline">AI integration for small businesses</h1>
+            <p>We use AI to improve existing workflows and reduce repetitive tasks.</p>
             <ConsultationButton />
           </div>
         </div>

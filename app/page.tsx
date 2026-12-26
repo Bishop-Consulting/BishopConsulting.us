@@ -1,6 +1,7 @@
 import { pageMetadata } from './seo';
 import { stories } from './client-success/stories';
 import { ConsultationButton } from './consultation-modal';
+import { Star } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -15,6 +16,14 @@ export default function Page() {
             <h1 id="headline">AI integration for small businesses</h1>
             <p>We use AI to improve existing workflows and reduce repetitive tasks.</p>
             <ConsultationButton />
+            <div className="google-rating">
+              <span aria-hidden="true">
+                {[1, 2, 3, 4, 5].map(star => (
+                  <Star key={star} size={16} fill="currentColor" />
+                ))}
+              </span>
+              Rated 5 stars on Google
+            </div>
           </div>
         </div>
         <Image className="hero-photo" src="/assets/johnson-city.webp" alt="Downtown Johnson City, Tennessee, with Buffalo Mountain in the distance" width="2000" height="1124" priority />

@@ -102,11 +102,18 @@ nav .button { padding: .85rem 1.18rem; font-size: .94rem; }
   align-items: center;
   flex-wrap: wrap;
   gap: .25rem .625rem;
-  margin-top: 1rem;
+  margin-top: .625rem;
+  min-height: 44px;
+  text-decoration: none;
   font-size: .9375rem;
   font-weight: 500;
 }
-.google-rating span { display: flex; gap: 2px; color: #e59b00; }
+.google-rating:is(:hover, :focus-visible) { text-decoration: underline; }
+.google-rating span { display: flex; gap: 1px; color: #f5a800; }
+.google-rating svg { fill: currentColor; stroke-width: 1.5; }
+@media (max-width: 360px) {
+  .google-rating { font-size: .875rem; gap: .375rem; }
+}
 
 /* Service directory */
 .services { padding-block: 3.25rem; }
